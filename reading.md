@@ -1,6 +1,6 @@
 # Reading list
 
-- [x] read
+- [x] checked against the source
 - [ ] not yet checked against the source: confirm the details and the summary before citing. An entry without a link has not been looked up at all.
 
 ## What is science?
@@ -74,7 +74,7 @@
 ### Starting points
 
 - [ ] Karamanis, ["The machines are fine. I'm worried about us."](https://ergosphere.blog/posts/the-machines-are-fine/), blog (Mar 2026). The grunt work is how students build understanding.
-- [ ] Grushkin, ["AI in science: 5 existential questions, answered"](https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/), *MIT Technology Review* (22 Dec 2026). Overview of the debate.
+- [x] Grushkin, ["AI in science: 5 existential questions, answered"](https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/), *MIT Technology Review* (22 Dec 2026). Overview of the debate.
 - [ ] Manyika (ed.), ["AI & Science: What Is the Future of Discovery?"](https://www.amacad.org/bulletin/summer-2026/recent-daedalus-issue-ai-science-what-future-discovery), *Daedalus* special issue (winter/spring 2026). 33 short, open-access responses to pick from.
 
 ### What AI does to science as a whole
@@ -82,6 +82,16 @@
 - [ ] Hao, Xu, Li and Evans, ["Artificial intelligence tools expand scientists' impact but contract science's focus"](https://pubmed.ncbi.nlm.nih.gov/41535462), *Nature* 649, 1237-1243 (Jan 2026), [preprint](https://arxiv.org/abs/2412.07727). Individuals gain, the range of topics studied shrinks. Observational.
 - [ ] Kapoor and Narayanan, ["Could AI slow science?"](https://www.normaltech.ai/p/could-ai-slow-science), newsletter essay (Jul 2025). More papers is not more progress.
 - [ ] Kusumegi et al., ["Scientific production in the era of large language models"](https://doi.org/10.1126/science.adw3000), *Science* 390, 1240-1243 (Dec 2025). LLM users post more preprints, polished writing no longer signals quality. Observational.
+
+### What if AI does science on its own?
+
+- [x] Chiang, ["Catching crumbs from the table"](https://www.nature.com/articles/35014679), *Nature* 405, 517 (Jun 2000), 1 p. Fiction, later reprinted as "The Evolution of Human Science". Science has moved beyond human comprehension, and human scientists interpret the work of "metahumans".
+- [x] Boesch, ["More-than-human science"](https://aeon.co/essays/when-ais-do-science-it-will-be-strange-and-incomprehensible), Aeon (Apr 2025). If AI sets its own research agenda, its science may become unintelligible to us. It would exist alongside human science, not replace it.
+- [x] Kempes and Krakauer, ["Science After Super Intelligence"](https://nautil.us/science-after-super-intelligence-1286807/), Nautilus (Nov 2026). If AI solves the problems, the argument from usefulness weakens and the search for meaning remains.
+- [x] Krenn and Champion, ["Philosophy of Autonomous Science: Ten Questions for the Coming Age of Artificial Scientists"](https://www.amacad.org/publication/daedalus/philosophy-autonomous-science-ten-questions-coming-age-artificial-scientists), *Daedalus* (winter/spring 2026). Imagines independent artificial scientists, but assumes that humans still set the direction.
+- [x] Harris, ["Mass-produced science is coming. What happens to scientists?"](https://www.thetransmitter.org/artificial-intelligence/mass-produced-science-is-coming-what-happens-to-scientists/), The Transmitter (Jul 2026). Humans choose the questions only until AI knows better which answers we want.
+- [x] ["Why AI cannot do good science without humans"](https://www.nature.com/articles/d41586-026-01551-3), *Nature* editorial (May 2026). The opposing view: AI scientists should support human researchers, not replace them.
+- [ ] Evans and Duede, ["After Science"](https://doi.org/10.1126/science.aec7650), *Science* (Nov 2025). Our control of nature may outpace our understanding of it.
 
 ### Mathematics as a test case (2026)
 
